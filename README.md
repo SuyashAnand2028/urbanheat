@@ -1,2 +1,2 @@
-# urbanheat
-Synthetic urban heat dashboard and GeoJSON API built with Angular, Leaflet, and FastAPI.
+# UrbanHeat
+Synthetic urban temperature demonstration. Run `docker compose up --build`, open http://localhost:8083; API docs http://localhost:8003/docs. Run `docker compose exec backend pytest -q`. Map tiles require internet. Angular uses RxJS switchMap for stale request cancellation, routing and lifecycle cleanup. GeoJSON points use longitude/latitude order. Risk labels are illustrative thresholds, not validated health guidance. Data is in memory; no live climate feed, authentication, database or actual interpolated heatmap. Development server only. Next steps: add historical database, real weather ingestion, map accessibility and frontend tests.
